@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free, accessible foundational maths practice with step-by-step feedback.">
+<title>NumberRush Community</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<noscript><p class="note">JavaScript is required for interactive questions. No account is needed.</p></noscript>
+<a class="skip" href="#main">Skip to practice</a>
+<header><div class="brand"><span class="mark" aria-hidden="true">✦</span><span>NumberRush <small>Community</small></span></div><span class="tag">Free maths practice</span></header>
+<main id="main" tabindex="-1">
+  <section id="setup" aria-labelledby="setup-title">
+    <p class="eyebrow">Foundation maths</p>
+    <h1 id="setup-title">Small steps.<br>Big progress.</h1>
+    <p class="intro">Build your confidence, one question at a time. Choose a topic and practise at your own pace.</p>
+    <form id="settings" class="panel">
+      <label for="topic">Choose a topic</label>
+      <select id="topic" name="topic"><option value="mixed">Mixed practice</option></select>
+      <label for="level">Choose your level</label>
+      <select id="level" name="level"><option value="foundation">Grades 1–2 · Build confidence</option><option value="building">Grades 3–4 · Stretch yourself</option></select>
+      <label for="count">Questions per round</label>
+      <select id="count" name="count"><option>5</option><option selected>10</option><option>15</option></select>
+      <button type="submit" class="primary">Start practice</button>
+    </form>
+    <aside class="note"><strong>Practice without pressure.</strong> No timer, account or public scoreboard. You'll see worked feedback after every question.</aside>
+  </section>
+  <section id="play" hidden aria-labelledby="question-heading">
+    <div class="roundhead"><span id="progressText" class="eyebrow"></span><button id="exit" class="secondary" type="button">End round</button></div>
+    <progress id="progress" value="0" max="10" aria-label="Round progress"></progress>
+    <div class="panel question-panel">
+      <p id="topicLabel" class="eyebrow"></p>
+      <h1 id="question-heading" tabindex="-1"></h1>
+      <form id="answer-form" novalidate>
+        <label for="answer">Your answer <span id="unit"></span></label>
+        <input id="answer" autocomplete="off" spellcheck="false" placeholder="Enter your answer" required aria-describedby="answer-help answer-error">
+        <p id="answer-help" class="help">You can enter a number, decimal or fraction such as 1/2.</p>
+        <p id="answer-error" role="alert" class="error"></p>
+        <button id="check" type="submit" class="primary">Check answer</button>
+      </form>
+      <button id="skip" class="secondary" type="button">Show me how</button>
+      <div id="feedback" class="feedback" role="status" aria-live="polite" hidden><h2 id="feedback-title"></h2><p id="explanation"></p></div>
+      <button id="next" class="primary" type="button" hidden>Next question</button>
+    </div>
+  </section>
+  <section id="summary" hidden aria-labelledby="summary-title">
+    <p class="eyebrow">Round review</p>
+    <h1 id="summary-title" tabindex="-1">Keep going!</h1>
+    <p class="intro" id="summary-copy"></p>
+    <div class="stats"><div class="panel"><strong id="score"></strong><span>Correct first time</span></div><div class="panel"><strong id="completed"></strong><span>Questions reviewed</span></div></div>
+    <div class="panel"><h2>What to practise next</h2><ul id="review"></ul></div>
+    <div class="actions"><button id="again" class="primary" type="button">Practise again</button><button id="print" class="secondary" type="button">Print review</button></div>
+  </section>
+</main>
+<footer>NumberRush Community · Original practice questions, not official examination material. <a href="PRIVACY.md">Privacy</a> · <a href="https://github.com/adegbolawuraola1996-arch/numberrush-community">Source code</a></footer>
+</body>
+</html>
