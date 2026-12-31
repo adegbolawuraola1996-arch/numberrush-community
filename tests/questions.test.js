@@ -1,3 +1,7 @@
+/* Copyright (c) 2026 adegbolawuraola1996-arch
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * Original MIT notice retained in LICENSES/MIT.txt.
+ */
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {topics,levels,question,isCorrect,parseAnswer,makeRound} from "../src/questions.js";

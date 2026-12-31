@@ -1,3 +1,7 @@
+/* Copyright (c) 2026 adegbolawuraola1996-arch
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * Original MIT notice retained in LICENSES/MIT.txt.
+ */
 // Dependency-free controller integration test. This is not a real browser or accessibility audit.
 import {test} from "node:test";
 import assert from "node:assert/strict";

@@ -12,4 +12,8 @@ Please do not submit names, photos, answer records, classroom codes, student ide
 
 Maintain readability and keyboard access. Add tests for new generators and verify worked answers manually. Be respectful and use constructive language; see the [code of conduct](CODE_OF_CONDUCT.md).
 
-By submitting a contribution under the project's MIT licence, contributors agree to license their contribution under the same project licence and confirm they have the right to submit it.
+## Rights and contribution review
+
+General suggestions and usability feedback are welcome without a contributor agreement. For code, question banks, documentation, artwork or other material intended to be merged, read [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) first. The public project uses AGPL-3.0-only from v0.2.0. Before merging external copyrightable contributions, the maintainer requires a separate, explicit contributor licence agreement granting the rights needed for alternative licensing. Opening a pull request, commenting, or using a sign-off is not acceptance of such an agreement.
+
+Do not submit signed agreements or identity records publicly. A private, secure signing route must be arranged before acceptance. Until the agreement and rights are documented, copyrightable contributions must not be merged.

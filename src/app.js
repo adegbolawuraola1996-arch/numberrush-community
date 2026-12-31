@@ -1,3 +1,7 @@
+/* Copyright (c) 2026 adegbolawuraola1996-arch
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * Original MIT notice retained in LICENSES/MIT.txt.
+ */
 import {topics, makeRound, isCorrect, parseAnswer} from "./questions.js";
 const byId = id => document.getElementById(id);
 const settings=byId("settings"), form=byId("answer-form");

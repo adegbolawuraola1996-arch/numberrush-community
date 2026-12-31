@@ -1,3 +1,7 @@
+/* Copyright (c) 2026 adegbolawuraola1996-arch
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * Original MIT notice retained in LICENSES/MIT.txt.
+ */
 // Original, dependency-free question generators. Questions are not official exam items.
 export const topics = Object.freeze({
   arithmetic: "Number & calculations",
